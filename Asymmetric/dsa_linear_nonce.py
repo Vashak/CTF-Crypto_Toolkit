@@ -1,8 +1,8 @@
 """
 =========================================================
-🎯 Objective: DSA Private Key Recovery via Related Nonces
-💀 Vulnerability: Linear Nonce Increment (k2 = k1 + 1337)
-🛠️ Method: 
+Objective: DSA Private Key Recovery via Related Nonces
+Vulnerability: Linear Nonce Increment (k2 = k1 + 1337)
+Method: 
    1. Requests two signatures from the server.
    2. Exploits the linear relationship between the nonces to build a system of equations modulo q.
    3. Isolates and calculates the server's private key (x).
