@@ -1,9 +1,9 @@
 """
-🎯 Objective: Diffie-Hellman Shared Secret Recovery via Cryptographic Oracle
+Objective: Diffie-Hellman Shared Secret Recovery via Cryptographic Oracle
 
-💀 Vulnerability: Key Reuse & Lack of input validation on public parameters (g, pub)
+Vulnerability: Key Reuse & Lack of input validation on public parameters (g, pub)
 
-🛠️ Method:
+Method:
 1. Intercepts the original Diffie-Hellman exchange parameters: p, pubA, pubB, and the encrypted flag.
 2. Initiates a new session with Bob, who reuses his original private key (privB).
 3. Injects the original prime 'p', but poisons the parameters by sending g = pubA and pub = pubA.
