@@ -1,9 +1,9 @@
 """
-🎯 Objective: Diffie-Hellman Private Key Recovery via Smooth Prime Injection
+Objective: Diffie-Hellman Private Key Recovery via Smooth Prime Injection
 
-💀 Vulnerability: Lack of validation on the mathematical structure of the provided prime 'p' (only size and primality are checked).
+Vulnerability: Lack of validation on the mathematical structure of the provided prime 'p' (only size and primality are checked).
 
-🛠️ Method:
+Method:
 1. Forges a custom prime p = K + 1 where K is a B-smooth number (product of many small primes).
 2. Sends the poisoned p, along with g=2 and a dummy public value, to Bob.
 3. Bypasses the server's asserts (p is prime, p >= NBITS).
@@ -79,4 +79,4 @@ key = hashlib.sha256(long_to_bytes(shared_secret)).digest()[:16]
 cipher = AES.new(key, AES.MODE_ECB)
 flag = unpad(cipher.decrypt(bytes.fromhex(ctflag_originale)), 16)
 
-print(f"\n[🔥] BERSAGLIO DISTRUTTO. FLAG: {flag.decode()}")
+print(f"\n BERSAGLIO DISTRUTTO. FLAG: {flag.decode()}")
