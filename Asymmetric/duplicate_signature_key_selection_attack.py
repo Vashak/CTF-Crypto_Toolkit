@@ -1,8 +1,8 @@
 """
 =========================================================
-🎯 Objective: RSA Signature Forgery via Duplicate Key Selection
-💀 Vulnerability: Insecure Parameter Input (User-provided p, q)
-🛠️ Method: 
+Objective: RSA Signature Forgery via Duplicate Key Selection
+Vulnerability: Insecure Parameter Input (User-provided p, q)
+Method: 
    1. Requests a target hash (H) and a signature (sig) from the server.
    2. Generates two custom 512-bit "Smooth Primes" (p, q).
    3. Solves the Discrete Logarithm Problem (DLP) modulo p and q 
