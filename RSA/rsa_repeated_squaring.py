@@ -1,7 +1,7 @@
 """
-🎯 Objective: RSA Decryption with Even Exponent (Repeated Squaring)
-💀 Vulnerability: Non-invertible Public Exponent (e = 2^16)
-🛠️ Method:
+Objective: RSA Decryption with Even Exponent (Repeated Squaring)
+Vulnerability: Non-invertible Public Exponent (e = 2^16)
+Method:
 1. Factors the modulus N by exploiting the flawed generation of primes (N ≈ 8 * x^2).
 2. Extracts p and q using gmpy2.isqrt(N // 8) and a local search.
 3. Identifies the inability to compute the private key 'd' due to e = 65536 being even.
