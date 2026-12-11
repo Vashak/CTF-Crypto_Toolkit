@@ -1,8 +1,8 @@
 """
 =========================================================
-🎯 Objective: Stream Cipher Known Plaintext Attack (KPA)
-💀 Vulnerability: Keystream reuse / Deterministic keystream
-🛠️ Method: 
+Objective: Stream Cipher Known Plaintext Attack (KPA)
+Vulnerability: Keystream reuse / Deterministic keystream
+Method: 
    1. Uses a known plaintext (p_rand) and its corresponding ciphertext (c_rand).
    2. Recovers the raw keystream segment via XOR: Keystream = Plaintext ⊕ Ciphertext.
    3. Slides the recovered keystream across the encrypted flag byte-by-byte.
