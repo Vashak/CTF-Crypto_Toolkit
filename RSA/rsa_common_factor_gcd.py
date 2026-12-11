@@ -1,8 +1,8 @@
 """
 =========================================================
-🎯 Objective: RSA Common Factor Attack (GCD)
-💀 Vulnerability: Poor PRNG causing Prime Number Reuse across Moduli
-🛠️ Method: 
+Objective: RSA Common Factor Attack (GCD)
+Vulnerability: Poor PRNG causing Prime Number Reuse across Moduli
+Method: 
    1. Connects via sockets to rapidly download multiple RSA moduli (N_clones).
    2. Calculates the Greatest Common Divisor (GCD) pairwise between all gathered moduli.
    3. If two moduli share a prime factor, the GCD instantly extracts it, breaking the encryption.
