@@ -1,9 +1,9 @@
 """
-🎯 Objective: RSA Low Public Exponent (e=5) via Hastad's Broadcast Attack
+Objective: RSA Low Public Exponent (e=5) via Hastad's Broadcast Attack
 
-💀 Vulnerability: The server encrypts the exact same plaintext message using the same small public exponent (e=5) across multiple independently generated moduli. Without random padding (like OAEP), this enables a Chinese Remainder Theorem (CRT) fusion.
+Vulnerability: The server encrypts the exact same plaintext message using the same small public exponent (e=5) across multiple independently generated moduli. Without random padding (like OAEP), this enables a Chinese Remainder Theorem (CRT) fusion.
 
-🛠️ Method:
+Method:
 1. Establishes a persistent connection to the remote service to prevent the message array from being reshuffled.
 2. Iterates systematically through the 3 possible choices.
 3. For each choice, queries the server 5 times to collect a set of 5 moduli (N) and 5 ciphertexts (C).
