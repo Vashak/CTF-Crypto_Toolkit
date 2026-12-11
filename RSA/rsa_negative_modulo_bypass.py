@@ -1,13 +1,13 @@
 """
-🎯 Objective: Extract RSA public key `n` & Bypass Decryption Oracle divisor checks.
+Objective: Extract RSA public key `n` & Bypass Decryption Oracle divisor checks.
 
-💀 Vulnerability: 
+Vulnerability: 
 - The server computes Modulo operations on un-sanitized negative inputs.
 - Python handles negative modulos by wrapping around (e.g., -c_flag^d % n = n - m_flag).
 - The divisor check firewall (`m % used == 0`) fails against `n - m_flag`.
 - Universal Modulo Trap: If -1 is added to the `used` array first, EVERY subsequent decryption fails because X % -1 == 0 is always True.
 
-🛠️ Method:
+Method:
 1. Parse the initial encrypted flag (`c_flag`).
 2. CRITICAL ORDER: First, send the negative ciphertext (`-c_flag`) to the Decryption Oracle. 
 3. The server decodes it to `-m_flag` and applies modulo `n`, yielding `n - m_flag`. This bypasses the firewall since only `m_flag` is in the `used` list at this point.
