@@ -1,12 +1,12 @@
 """
-🎯 Objective: Forgery of RSA Public Key to Validate a Pre-existing Signature.
+Objective: Forgery of RSA Public Key to Validate a Pre-existing Signature.
 
-💀 Vulnerability: 
+Vulnerability: 
 - User-provided RSA parameters (p, q, e).
 - Lack of binding between the provided signature and the server's original modulus.
 - Vulnerability to Smooth Prime generation.
 
-🛠️ Method:
+Method:
 1. Capture the target Hash (H) and Signature (sig) from the server.
 2. Generate custom primes p and q such that (p-1) and (q-1) are "smooth" (composed of small factors).
 3. Solve the Discrete Logarithm Problem (DLP) for e_p and e_q where sig^e ≡ H (mod p|q).
