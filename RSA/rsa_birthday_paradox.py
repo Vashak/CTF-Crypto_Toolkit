@@ -1,9 +1,9 @@
 """
-🎯 Objective: RSA Modulus Collision via Birthday Paradox
+Objective: RSA Modulus Collision via Birthday Paradox
 
-💀 Vulnerability: The RSA modulus N is generated using a restricted precomputed pool of only 500 primes. Due to the Birthday Paradox, requesting multiple public keys results in a high probability of two different moduli sharing a common prime factor.
+Vulnerability: The RSA modulus N is generated using a restricted precomputed pool of only 500 primes. Due to the Birthday Paradox, requesting multiple public keys results in a high probability of two different moduli sharing a common prime factor.
 
-🛠️ Method:
+Method:
 1. Connects to the remote service using `pwntools`.
 2. Repeatedly requests 50 encrypted flags, storing the corresponding moduli (N) and ciphertexts (ct).
 3. Iterates through the collected moduli to find a collision where `gcd(N_i, N_j) > 1`, extracting the common prime factor `p`.
