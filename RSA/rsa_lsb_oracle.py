@@ -1,9 +1,9 @@
 """
-🎯 Objective: RSA LSB Oracle Exploitation & Public Key Extraction
+Objective: RSA LSB Oracle Exploitation & Public Key Extraction
 
-💀 Vulnerability: Unauthenticated encryption oracle combined with a Decryption Oracle that leaks the 3 least significant bits (M % 8) of the plaintext.
+Vulnerability: Unauthenticated encryption oracle combined with a Decryption Oracle that leaks the 3 least significant bits (M % 8) of the plaintext.
 
-🛠️ Method:
+Method:
 1. Extracts the hidden modulus N by requesting the ciphertexts of small integers (2, 3, 4, 9).
 2. Computes the GCD of (C_2^2 - C_4) and (C_3^2 - C_9), repeatedly dividing by 2 to purge even factors and isolate the pure modulus N.
 3. Requests the encrypted flag (C_flag) and the encrypted modular inverse of 8 (C_inv8).
