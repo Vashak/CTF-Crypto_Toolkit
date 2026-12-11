@@ -1,9 +1,9 @@
 """
-🎯 Objective: RSA Key Recovery via Flawed Private Key Generation
+Objective: RSA Key Recovery via Flawed Private Key Generation
 
-💀 Vulnerability: The server calculates the private parameter `q` as the modular inverse of `e` modulo `p` (instead of modulo phi(N)). This creates the mathematical relationship e*q = k*p + 1. Since p and q are of equal size, k is very small (k < e). This allows for a swift brute-force attack solving a quadratic equation to recover the prime factor p.
+Vulnerability: The server calculates the private parameter `q` as the modular inverse of `e` modulo `p` (instead of modulo phi(N)). This creates the mathematical relationship e*q = k*p + 1. Since p and q are of equal size, k is very small (k < e). This allows for a swift brute-force attack solving a quadratic equation to recover the prime factor p.
 
-🛠️ Method:
+Method:
 1. Iterates a small integer `k` from 1 to `e` (65537).
 2. For each `k`, constructs the quadratic equation: k*p^2 + p - e*N = 0.
 3. Calculates the discriminant (delta) and uses `gmpy2` to exact-integer square root it.
