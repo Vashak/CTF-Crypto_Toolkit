@@ -1,9 +1,9 @@
 """
-🎯 Objective: Recover Diffie-Hellman Shared Secret & Decrypt AES-ECB.
+Objective: Recover Diffie-Hellman Shared Secret & Decrypt AES-ECB.
 
-💀 Vulnerability: Weak Diffie-Hellman exponent generation (limited search space).
+Vulnerability: Weak Diffie-Hellman exponent generation (limited search space).
 
-🛠️ Method:
+Method:
 1. Intercepts public parameters p, g, pubA, and pubB.
 2. Identifies the weak exponent range [0, 1024] from the source code.
 3. Brute-forces the private exponent 'privA' by checking g^i ≡ pubA (mod p).
