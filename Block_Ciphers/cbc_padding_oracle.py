@@ -1,8 +1,8 @@
 """
 =========================================================
-🎯 Objective: CBC Padding Oracle Attack
-💀 Vulnerability: Verbose PKCS#7 padding validation errors
-🛠️ Method: 
+Objective: CBC Padding Oracle Attack
+Vulnerability: Verbose PKCS#7 padding validation errors
+Method: 
    1. Intercepts the IV and Ciphertext blocks.
    2. Iterates block by block, altering the previous ciphertext block (which acts as the IV for the current block) byte by byte, starting from the end.
    3. Sends the altered payload to the server's decryption endpoint.
